@@ -54,6 +54,19 @@ Full history on [LinkedIn](https://www.linkedin.com/in/mohdbasit/).
 
 Case studies are on my [portfolio](https://mohdbasit.com/?utm_source=github) and [Behance](https://www.behance.net/MohdBasit).
 
+## Android apps
+
+Native Android apps I design and build, open source under Apache 2.0, in 21 languages:
+
+| App | What it does |
+|-----|--------------|
+| **[Blueprint](https://github.com/mohd-basit/blueprint)** | Design handbook and screen toolkit: illustrated guides on design, UX research and accessibility, plus contrast, type scale and grid tools |
+| **[Council](https://github.com/mohd-basit/council)** | Ask several AI models the same question; they review each other's answers and one writes the final answer |
+| **[Recorder](https://github.com/mohd-basit/recorder)** | Voice recorder with on-device transcripts (whisper.cpp), 30+ spoken languages; audio never leaves the phone |
+| **[Gallery](https://github.com/mohd-basit/gallery)** | Photos and videos by year and month, copy text from photos and lift subjects, all on device |
+
+Coming to Google Play in early 2027.
+
 ## Open source design
 
 Design and accessibility proposals for design systems and products at large companies:
